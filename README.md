@@ -6,7 +6,7 @@ This repository contains the default [community health files](https://help.githu
 
 ### Reporting a Vulnerability
 
-If you discover a security vulnerability within HydePHP code or related service, please send an e-mail to the creator, Caen De Silva, via caen@desilva.se.
+If you discover a security vulnerability within HydePHP code or related service, please send an e-mail to the creator, Emma De Silva, via emma@desilva.se.
 
 All security vulnerabilities will be promptly addressed.
 
